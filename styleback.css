@@ -1,0 +1,26 @@
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 55px;
+
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+
+  border: none;
+  background: #000;
+  color: #fff;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  display: none;          /* hidden by default */
+  z-index: 9999;          /* above everything */
+}
+
+#backToTop:hover {
+  opacity: 0.85;
+}
+html {
+  scroll-behavior: smooth;
+}

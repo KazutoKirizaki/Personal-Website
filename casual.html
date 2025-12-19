@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <meta charset="UTF-8" />
+ <meta name="description" content="Group Activity of Students in CIT-1A"/> 
+ <meta name="keyword" content="Group, Teamwork, Bond"/> 
+ <meta name="author" content="James Ryan B. Esteban"/> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+ <title>BLACK ZENITH</title>
+
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="styleimage.css">
+ <link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="styleback.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+  <img src="logo.png" alt="Black Zenith Logo" class="logo">
+
+  <div class="brand-text">
+    <h1>BLACK ZENITH</h1>
+  </div>
+</header>
+
+<!-- MAIN NAVIGATION -->
+<nav class="main-nav">
+ <a href="index.html">HOME</a>
+ <a href="new.html">NEW</a>
+ <a href="casual.html" class="active">CLOTHING</a>
+ <a href="designer.html">DESIGNERS</a>
+</nav>
+
+<!-- GENRE NAVIGATION -->
+<!-- GENRE NAVIGATION -->
+<nav class="genre-nav">
+ <a href="monochrome.html">MONOCHROME</a>
+ <a href="casual.html">CASUAL</a>
+ <a href="minimalist.html">MINIMALIST</a>
+ <a href="streetwear.html">STREETWEAR</a>
+ <a href="vintage.html">VINTAGE</a>
+ <a href="athleisure.html">ATHLEISURE</a>
+</nav>
+
+<section class="genre-grid">
+
+    <div class="genre-item">
+        <img src="casual.png" alt="">
+        <p>Grey Polo</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="casual2.png" alt="">
+        <p>Black T-shirt</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="casual3.png" alt="">
+        <p>White T-shirt</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 4</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 5</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 6</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 7</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 8</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 9</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 10</p>
+    </div>
+        <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 11</p>
+    </div>
+        <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 12</p>
+    </div>
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 13</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 14</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 15</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 16</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 17</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 18</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 19</p>
+    </div>
+
+    <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 20</p>
+    </div>
+
+      </div>
+        <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 21</p>
+    </div>
+
+    <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 22</p>
+    </div>
+
+        <div class="genre-item">
+         <img src="comingsoon.png" alt="">
+        <p>Item 23</p>
+    </div>
+           <div class="genre-item">
+        <img src="comingsoon.png" alt="">
+        <p>Item 24</p>
+    </div>
+    
+    
+    
+</section>
+
+ <button id="backToTop" aria-label="Back to top">↑</button>
+
+ 
+<script>
+  const backToTopBtn = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  });
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+<script>
+  const currentPage = window.location.pathname.split("/").pop();
+  const links = document.querySelectorAll(".genre-nav a");
+
+  links.forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("active");
+    }
+  });
+</script>
+
+</body>
+</html>
+
+

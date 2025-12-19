@@ -1,0 +1,36 @@
+.hex-wrap {
+  width: 180px;
+  aspect-ratio: 1 / 1.15; /* Maintains the hexagonal shape ratio */
+  filter: drop-shadow(0 0 20px var(--accent-red-glow));
+  margin: auto;
+  display: block;
+}
+
+.hex {
+  width: 100%;
+  height: 100%;
+  padding: 4px; /* Optional border spacing */
+  background: linear-gradient(135deg, var(--accent-red), var(--accent-gold));
+  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hex img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Keeps image ratio without stretching */
+  clip-path: inherit; /* Matches the hexagon */
+  display: block;
+}
+
+p a {
+  color: inherit;        /* Same color as normal text */
+  text-decoration: none; /* Remove underline */
+}
+
+p a:hover {
+  text-decoration: underline; /* Optional: subtle hover */
+}

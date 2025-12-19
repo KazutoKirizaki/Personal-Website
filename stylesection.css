@@ -1,0 +1,106 @@
+ section {
+
+ padding: 40px; /* Adds inner spacing inside sections */
+
+ max-width: 1100px; /* Limits section width for better layout */
+
+ margin: auto; /* Centers section in the page */
+
+ background: url(banner4.png);
+
+ margin-top: 20px; /* Adds space above each section */
+
+ border-radius: 10px; /* Rounds the section corners */
+
+  background: url(banner4.png) no-repeat center;
+
+ color:rgb(255, 255, 255);
+
+  background-size: cover; 
+ }
+  
+ /*about section */
+#about {
+  padding-top: 20px;   /* lowers ALL content */
+  margin-top: 10px;   /* space above section */
+  text-align: center;
+}
+
+#about h2 {
+  margin-bottom: 30px;
+}
+
+#about p {
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+ /*mission section */
+ #mission {
+  padding-top: 20px;   /* lowers ALL content */
+  margin-top: 10px;   /* space above section */
+  text-align: center;
+}
+
+#mision h2 {
+  margin-bottom: 30px;
+}
+
+#mission p {
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+ /*vision section */
+#vision {
+  padding-top: 20px;   /* lowers ALL content */
+  margin-top: 10px;   /* space above section */
+  text-align: center;
+}
+
+#vision h2 {
+  margin-bottom: 30px;
+}
+
+#vision p {
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+ /*offer section */
+ #offer {
+  padding-top: 20px;   /* lowers ALL content */
+  margin-top: 10px;   /* space above section */
+  text-align: center;
+}
+
+#offer h2 {
+  margin-bottom: 30px;
+}
+
+#offer p {
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+ /*contact section */
+
+#contact {
+  padding-top: 20px;   /* lowers ALL content */
+  margin-top: 10px;   /* space above section */
+  text-align: center;
+}
+
+#contact h2 {
+  margin-bottom: 30px;
+}
+
+#contact p {
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+ /*contact section */
+ section {
+  scroll-margin-top: 120px;
+}

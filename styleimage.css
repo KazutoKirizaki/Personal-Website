@@ -1,0 +1,135 @@
+.carousel {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  position: relative;
+}
+
+.group {
+  display: flex;
+  animation: slide 18s linear infinite;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: 200px;
+  margin-right: 20px;
+    position: relative; /* allows text overlay */
+    
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card-text {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 14px;
+
+  background: rgba(0, 0, 0, 0.5);
+  padding: 6px 12px;
+  border-radius: 20px;
+
+  pointer-events: none; /* text won't block clicks */
+
+  
+}
+
+.glass {
+  background: rgba(73, 73, 73, 0.372);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  border-radius: 20px;
+  padding: 15px;
+  width: 90%;
+  max-width: 1200px;
+  position: absolute;
+  bottom: -260px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1
+  
+}
+
+.label {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Smooth infinite scroll */
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* ------------------------------ */
+/* MAIN NAV BAR BELOW HEADER     */
+/* ------------------------------ */
+
+.main-nav {
+    background: hwb(0 0% 100% / 0.792);
+    text-align: center;
+    padding: 10px 0;
+}
+
+.main-nav a {
+    color: rgb(241, 250, 252);
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+.main-nav a:hover {
+    color: #e0e0e0;
+}
+
+/* Highlight active page */
+.main-nav .active {
+    border-bottom: 2px solid white;
+}
+
+
+/* ------------------------------ */
+/* GENRE NAVIGATION BAR           */
+/* ------------------------------ */
+
+.genre-nav {
+    background: #222;
+    text-align: center;
+    padding: 12px 0;
+}
+
+.genre-nav a {
+    color: #dcdcdc;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+}
+
+.genre-nav a:hover {
+    color: white;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+}
+
+
+.brand-text {
+    left:20px ;
+}
+
